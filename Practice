@@ -6,5 +6,10 @@ simple multiplying function
 fun double(y)= 5*y;
 double 6;
 
+(*
+Recursive Function
+*)
 
-
+fun factorial(b) = if b=0 then 1
+= else b*factorial(b-1);
+factorial (5);
