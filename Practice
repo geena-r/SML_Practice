@@ -1,1 +1,10 @@
+(*
+Function Example
+simple multiplying function
+*)
+
+fun double(y)= 5*y;
+double 6;
+
+
 
